@@ -84,9 +84,13 @@ Persistent State (seen_jobs.json)
 
 
 job_alert/
+
 ├── job_alert.py # Main scraper + filtering pipeline
+
 ├── alert.bat # Batch runner for scheduled execution
+
 ├── seen_jobs.json # Deduplication state store
+
 └── README.md
 
 
