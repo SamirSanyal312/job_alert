@@ -52,19 +52,33 @@ It is designed to help candidates discover newly posted roles early and apply qu
 
 
 Job Sources (LinkedIn, Dice)
+
 ↓
+
 Web Scraper
+
 ↓
+
 Deduplication Layer
+
 ↓
+
 Job Enrichment (details page)
+
 ↓
+
 Filtering + Scoring Engine
+
 ↓
+
 Top-N Selection
+
 ↓
+
 Discord Notification
+
 ↓
+
 Persistent State (seen_jobs.json)
 
 
